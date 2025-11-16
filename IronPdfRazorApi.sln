@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IronPdfRazorApi", "IronPdfRazorApi.csproj", "{E525BCFF-5D88-498A-B16B-0052121DCBD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E525BCFF-5D88-498A-B16B-0052121DCBD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E525BCFF-5D88-498A-B16B-0052121DCBD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E525BCFF-5D88-498A-B16B-0052121DCBD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E525BCFF-5D88-498A-B16B-0052121DCBD1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {26917AF4-58C5-49F6-ADA9-28D1F972147B}
+	EndGlobalSection
+EndGlobal
